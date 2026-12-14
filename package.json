@@ -1,0 +1,32 @@
+{
+  "name": "nextjs-shopify-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Headless Shopify storefront built with Next.js App Router, the Storefront API and Tailwind CSS.",
+  "license": "MIT",
+  "author": "Haseeb Ahsan (https://designdeck.haseebahsan.workers.dev)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "magic-string": "^0.30.21"
+  }
+}

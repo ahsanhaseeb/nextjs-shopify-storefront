@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #111111;
+  --color-muted: #6b6b6b;
+  --color-line: #e7e5e4;
+  --color-sale: #b42318;
+}
+
+body {
+  @apply bg-white text-ink antialiased;
+}
+
+.prose-product p {
+  @apply mb-3 leading-relaxed text-muted;
+}
+.prose-product ul {
+  @apply mb-3 list-disc pl-5 text-muted;
+}
